@@ -1,0 +1,3 @@
+- Frequency Docs: https://github.com/LibertyDSNP/frequency-docs/tree/main/pages
+- Mnemonic: https://medium.com/coinmonks/mnemonic-generation-bip39-simply-explained-e9ac18db9477
+- Frequency website: https://www.frequency.xyz/
